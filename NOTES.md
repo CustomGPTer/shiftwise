@@ -1,8 +1,7 @@
-Shiftwise 1.0.4 ties the app into TorusApps.com.
+Shiftwise 1.0.5.
 
-- Check for updates now reads the signed catalogue on TorusApps.com instead of GitHub, only when you tap Check now; when a newer version is out it says Update available and opens the Shiftwise page (nothing downloads in the app).
-- More apps now opens torusapps.com; the list of apps and icons inside Shiftwise are gone.
-- About now has Website, More apps, Privacy policy and Email links to torusapps.com.
-- The privacy statement says the update check uses torusapps.com.
+- More reliable clocking. Late arrivals and departures are caught more reliably, GPS readings that aren't accurate enough are ignored, and Shifts › Review missed clocking events lets you fix any that were missed.
+- Overlapping shifts are refused, and past pay is protected when rates or settings change later.
+- Optional pay for work outside your normal hours.
 
 Installs over the earlier version and keeps everything.
