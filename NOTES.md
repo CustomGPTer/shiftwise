@@ -1,16 +1,16 @@
-## Shiftwise 1.0.6
+## Shiftwise 1.0.7
 
-Fixes clocking in and out at the wrong times.
+More fixes to automatic clocking in and out.
 
-- A rough location reading on site (indoors, between buildings) no longer counts as leaving. Shiftwise now only accepts that you've left when the reading clearly puts you outside the site; an unsure one is checked with a precise fix first.
-- While the leaving countdown is running, Shiftwise takes precise location checks. If you're still on site, the departure is cancelled and your shift carries on.
-- When a departure is confirmed, it uses the time you first left, not the time it was confirmed.
-- An old "on site" state left at another site no longer stops automatic clock-in.
-- If the clock-in question can't be shown, the five-minute automatic clock-in still happens.
-- Clock timers (the five-minute clock-in, the leaving countdown) now also use alarms that run while the phone is asleep.
-- If site boundaries fail to register, Shiftwise retries at every health check instead of every six hours.
-- Shifts → Review missed clocking events now also lists departures that weren't trusted and questions that couldn't be shown.
+- After you leave a site, Shiftwise spends five minutes checking your location. A later on-site reading cancels a wrong clock-out; a real departure keeps the time you left.
+- Arriving at a site now needs a location reading that puts you inside it.
+- Breaks are trimmed to the end of the shift, and breaks outside a shift are removed. Shifts already affected by this are repaired automatically.
+- Automatic backups now only tidy up the copies this install made, keeping the newest ten.
+- Clock-out can start even if Shiftwise missed your arrival; a single outside reading no longer closes a manual off-site shift.
+- Fully automatic clocking works even with the Clock prompts notifications muted.
+- Overlapping sites no longer keep pushing back an overdue clock-out.
+- Return journeys finish at the right home-arrival time.
 
-Installs over 1.0.5 and keeps all your shifts, sites and settings. Shifts already recorded at the wrong times need correcting with Edit shift.
+Installs over 1.0.6 and keeps all your shifts, sites and settings.
 
 Download Shiftwise.apk below, or from https://torusapps.com/shiftwise/
